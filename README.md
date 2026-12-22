@@ -6,6 +6,10 @@ Estudio estadístico descriptivo e inferencial sobre **26,056 viviendas ofertada
 
 > Proyecto desarrollado originalmente en el marco de **Estadística II (ESPOL)** y adaptado para portafolio personal.
 
+Enlace fuente original: [Real Estate Listings in Portugal](https://www.kaggle.com/datasets/luvathoms/portugal-real-estate-2024)
+
+[**Leer el informe técnico completo (PDF)**](./informe_viviendas_portugal.pdf)
+
 ## Resumen del proyecto
 
 El mercado inmobiliario portugués presenta una marcada dispersión de precios impulsada por la ubicación, la eficiencia energética y las comodidades de cada propiedad. En este proyecto se recorre el flujo completo de un análisis estadístico aplicado:
