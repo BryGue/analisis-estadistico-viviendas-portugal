@@ -1,5 +1,3 @@
-# analisis-estadistico-viviendas-portugal
-
 # Análisis estadístico de los factores asociados al precio de viviendas en Portugal
 
 Estudio estadístico descriptivo e inferencial sobre **26,056 viviendas ofertadas en Portugal** (`portugal_listings_clean.csv`) con el objetivo de identificar, cuantificar y modelar los factores estructurales, energéticos, de equipamiento y geográficos asociados al precio anunciado en el mercado inmobiliario.
