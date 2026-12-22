@@ -34,8 +34,8 @@ Calculadas frente al precio en su escala monetaria original:
 
 ### 3. Disparidad geográfica y eficiencia energética
 * **Concentración de oferta:** Los 10 distritos principales concentran el **83.93%** de las publicaciones, encabezados por Lisboa (16.52%), Porto (12.51%), Braga (10.75%) y Setúbal (7.54%).
-* **ANOVA por distrito:** Diferencias altamente significativas (F = 556.34, p < 2.2*10^-16). Según **Tukey**, los promedios más altos corresponden a **Lisboa** (923,040.6 €), **Faro** (906,712.1 €), **Setúbal** (677,772.1 €) y **Porto** (449,201.2 €).
-* **Certificación energética:** Diferencias significativas entre categorías (F = 1358, p < 2.2*10^-16), lideradas por las viviendas con calificación **A** y **A+**.
+* **ANOVA por distrito:** Diferencias altamente significativas (F = 556.34, $`p < 2.2  \times 10^{-16}`$). Según **Tukey**, los promedios más altos corresponden a **Lisboa** (923,040.6 €), **Faro** (906,712.1 €), **Setúbal** (677,772.1 €) y **Porto** (449,201.2 €).
+* **Certificación energética:** Diferencias significativas entre categorías (F = 1358, $`p < 2.2 \times 10^{-16}`$), lideradas por las viviendas con calificación **A** y **A+**.
 
 ### 4. Impacto del equipamiento (Pruebas *t*)
 Todas las comodidades evaluadas presentan diferencias estadísticamente significativas en el precio medio:
